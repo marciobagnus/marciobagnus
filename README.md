@@ -1,83 +1,155 @@
+
 # Hola, soy Marcio Bagnus 👋
 
-### Ingeniería de software con mirada humana.
+### Software Engineering · Industrial Software · Applied AI
 
-🌐 [Conocé mi web personal: trayectoria, proyectos y un poco más sobre mí](https://marcio-bagnus.vercel.app/?utm_source=github&utm_medium=referral&utm_campaign=marca_personal&utm_content=readme_inicio)
+**Ingeniero en Sistemas de Información | UTN-FRC**
 
-Soy **Ingeniero en Sistemas de Información por la UTN FRC**, de Córdoba, Argentina. Mi recorrido conecta desarrollo de software, industria y problemas del mundo real.
+🌐 [Portfolio personal](https://marcio-bagnus.vercel.app/?utm_source=github&utm_medium=referral&utm_campaign=marca_personal&utm_content=readme_inicio) · 💼 [LinkedIn](https://www.linkedin.com/in/marciobagnus/) · 📫 [Contacto](mailto:marciobagnus@gmail.com)
 
-Me interesa comprender cómo funcionan los sistemas y cómo trabajan las personas que los usan. Quiero aportar en ese punto de encuentro entre **tecnología, personas y transformación**.
+> Software que conecta el mundo digital con el mundo real.
 
-> Mente de ingeniero. Curiosidad por las personas. Tecnología con propósito.
+Soy Ingeniero en Sistemas de Información, con más de 8 años de trayectoria profesional en ingeniería de software, integración de sistemas y desarrollo de aplicaciones empresariales.
 
-## Un poco sobre mí
+Mi recorrido conecta la industria automotriz en Iveco, los sistemas de gestión pública en la Municipalidad de Córdoba, las plataformas distribuidas de Mercado Libre y el software CAD/CAM para la industria metalmecánica en Libellula Software, Italia.
 
-- 🏭 Tengo experiencia en software industrial, CAD/CAM y digitalización de procesos.
-- 🌎 Mi recorrido incluye **Iveco, Municipalidad de Córdoba, Mercado Libre y Libellula Software en Italia**.
-- 🌱 Actualmente curso la **Licenciatura en Inteligencia Artificial en la UTN FRC**.
-- 🧩 Me interesan la arquitectura de software, el modelado de dominio y las soluciones que responden a necesidades concretas.
-- 🤝 Estoy explorando cómo integrar mi experiencia técnica con la comunicación, el liderazgo y el desarrollo de personas y organizaciones.
-- 🇦🇷 🇮🇹 Soy argentino e italiano. Trabajar en Italia amplió mi mirada sobre la industria y otras formas de hacer las cosas.
+Actualmente, oriento mi desarrollo profesional hacia el **software industrial, la automatización, la Industria 4.0 y la inteligencia artificial aplicada**, aprovechando mi experiencia en ingeniería de software para abordar problemas del mundo productivo.
 
-## Mi caja de herramientas
+🇦🇷 Córdoba, Argentina · 🇮🇹 Ciudadanía italiana · 🇪🇺 Disponibilidad para reubicación en Europa.
+
+## Áreas de conocimiento y desarrollo profesional
+
+| Área | Enfoque |
+| --- | --- |
+| Software Engineering | Desarrollo backend, arquitectura e integración de sistemas. |
+| Industrial Software | CAD/CAM, digitalización de procesos y trazabilidad de maquinaria. |
+| Industry 4.0 | Interés y formación progresiva en automatización, IoT y digitalización industrial. |
+| Artificial Intelligence | Formación universitaria en curso, con especial interés en Machine Learning y Computer Vision. |
+
+## Stack tecnológico
+
+### Tecnologías principales
 
 | Área | Tecnologías y prácticas |
 | --- | --- |
-| Backend | C# · .NET · Java · Spring Boot · Node.js · TypeScript |
-| Web | React · Next.js |
-| Datos | PostgreSQL · SQL Server · Prisma · NHibernate |
-| Arquitectura | APIs REST · Microservicios · Monolitos modulares · Clean Architecture · DDD |
+| Backend | C# · .NET · Java · Spring Boot |
+| Bases de datos | SQL Server |
+| Arquitectura | APIs REST · Microservicios · Sistemas distribuidos · Clean Architecture · DDD |
+| Ingeniería de software | Modelado de dominio · Patrones de diseño · Testing |
 | Entrega y operación | Git · CI/CD · Azure DevOps · Observabilidad |
 
-## Proyectos para conocer mi trabajo
+### Tecnologías complementarias y proyectos
+
+| Área | Tecnologías |
+| --- | --- |
+| Backend y lenguajes | Go · Node.js · TypeScript |
+| Frontend | React · Next.js |
+| Persistencia | PostgreSQL · Prisma · NHibernate |
+| IoT y sistemas embebidos | ESP32 · Arduino · C++ |
+| Simulación matemática | GNU Octave |
+
+## Proyectos destacados
 
 ### 🛠️ [Bagnus Platform](https://github.com/marciobagnus/bagnus-platform)
 
-La operación de un taller, conectada: clientes, máquinas, reparaciones y presupuestos en un mismo lugar. Cada ingreso genera una orden y los cambios de estado quedan registrados para mantener la trazabilidad.
+**Digitalización de procesos y trazabilidad de maquinaria.**
 
-**Next.js · TypeScript · PostgreSQL · Prisma · Monolito modular · Arquitectura limpia**
+Sistema de gestión desarrollado en el marco de mi Práctica Profesional Supervisada de Ingeniería en Sistemas de Información.
 
-### 🧵 [LOOMARQ](https://github.com/marciobagnus/loomarq-web)
+Integra la gestión de clientes, máquinas, órdenes de reparación y presupuestos, registrando los cambios de estado para garantizar la trazabilidad del ciclo de reparación.
 
-Una iniciativa para acercar la ingeniería digital a la producción industrial y la maquinaria automatizada. El sitio presenta la propuesta y abre un canal de consulta para conversar sobre problemas concretos de producción.
+El proyecto aplica modelado de dominio, arquitectura modular, separación de responsabilidades y pruebas automatizadas.
 
-**Industria · Digitalización · Manufactura**
-
-[Visitar LOOMARQ ↗](https://getloomarq.com)
-
-### 🛰️ [Operación Fuego de Quasar](https://github.com/marciobagnus/quasar)
-
-Challenge técnico de mi proceso de selección en Mercado Libre. Implementé una API en Go para localizar un emisor mediante trilateración y reconstruir un mensaje a partir de los fragmentos recibidos por tres satélites. Los endpoints permiten procesar los datos juntos o recibirlos por separado.
-
-**Go · API REST · Trilateración**
-
-### 🔌 [ESP32 · Servidor web IoT](https://github.com/marciobagnus/esp32-iot-web-server)
-
-Proyecto académico de 2024: un servidor web en un ESP32 para consultar sensores, controlar LEDs y un relé, y enviar mensajes a una pantalla OLED desde el navegador. El repositorio recupera el código del trabajo práctico y documenta su preparación en Arduino IDE; la compilación y el funcionamiento actual en hardware están pendientes de validación.
-
-**ESP32 · Arduino · C++ · HTTP**
-
-### 🤖 [Del cálculo al movimiento](https://github.com/marciobagnus/proyecto_robotica)
-
-Proyecto académico de simulación de cinemática directa e inversa de un robot de tres grados de libertad. Incluye matrices de Denavit-Hartenberg, cálculo y visualización de trayectorias en Octave.
-
-**Octave · Robótica · Simulación**
-
-## Fuera del código
-
-- 🎧 Me gusta el **progressive house** y explorar la música electrónica.
-- 🧠 La **psicología y la neurociencia** despiertan mi curiosidad: cómo aprendemos, cambiamos y crecemos.
-- 💬 Disfruto las conversaciones que conectan experiencias y abren nuevas perspectivas.
-
-## Conversemos
-
-Me interesa intercambiar ideas sobre **software industrial, transformación digital y el lado humano de la tecnología**.
-
-- 🌐 [Mi web personal](https://marcio-bagnus.vercel.app/?utm_source=github&utm_medium=referral&utm_campaign=marca_personal&utm_content=readme_contacto)
-- 💼 [LinkedIn](https://www.linkedin.com/in/marciobagnus/)
-- 📫 [marciobagnus@gmail.com](mailto:marciobagnus@gmail.com)
-- 🧵 [LOOMARQ · Mi iniciativa de software industrial](https://getloomarq.com)
+**Next.js · TypeScript · PostgreSQL · Prisma · Modular Monolith · Clean Architecture**
 
 ---
 
-*Ingenieros con sentimientos.*
+### 🔌 [ESP32 — Monitoring & Control](https://github.com/marciobagnus/esp32-iot-web-server)
+
+**IoT, sistemas embebidos e interacción entre hardware y software.**
+
+Proyecto académico de 2024 que implementa un servidor web sobre un ESP32 para consultar sensores, controlar LEDs y un relé, y enviar mensajes a una pantalla OLED desde el navegador.
+
+Una aproximación práctica a la conexión entre sistemas informáticos y dispositivos físicos.
+
+El repositorio documenta el trabajo académico original. La compilación y el funcionamiento actual sobre hardware están pendientes de validación.
+
+**ESP32 · Arduino · C++ · HTTP · IoT**
+
+---
+
+### 🤖 [Robotic Arm Kinematics Simulation](https://github.com/marciobagnus/proyecto_robotica)
+
+**Robótica, modelado matemático y simulación.**
+
+Proyecto académico de simulación de un robot de tres grados de libertad, aplicando conceptos de cinemática directa e inversa, matrices de Denavit-Hartenberg y cálculo de trayectorias.
+
+Explora la relación entre modelos matemáticos, algoritmos y movimiento de sistemas físicos.
+
+**GNU Octave · Robotics · Kinematics · Simulation**
+
+---
+
+### 🛰️ [Operación Fuego de Quasar](https://github.com/marciobagnus/quasar)
+
+**Backend Engineering y resolución algorítmica de problemas.**
+
+Challenge técnico de mi proceso de selección en Mercado Libre.
+
+Implementación de una API REST en Go para localizar un emisor mediante trilateración y reconstruir mensajes a partir de fragmentos recibidos por tres satélites.
+
+**Go · REST API · Algorithms · Trilateration**
+
+---
+
+### 🧵 [LOOMARQ](https://github.com/marciobagnus/loomarq-web)
+
+**Iniciativa emprendedora orientada a la transformación digital industrial.**
+
+Una iniciativa que explora cómo la ingeniería de software y las tecnologías digitales pueden contribuir a resolver necesidades concretas de la industria manufacturera y la maquinaria automatizada.
+
+**Industrial Software · Manufacturing · Digital Transformation**
+
+[Visitar LOOMARQ ↗](https://getloomarq.com)
+
+## Formación académica
+
+- 🎓 **Ingeniería en Sistemas de Información** — Universidad Tecnológica Nacional, Facultad Regional Córdoba. Graduado.
+- 🧠 **Licenciatura en Inteligencia Artificial** — Universidad Tecnológica Nacional, Facultad Regional Córdoba. En curso.
+
+## Mi dirección profesional
+
+Me interesa profundizar en la convergencia entre la ingeniería de software, los sistemas industriales y la inteligencia artificial.
+
+Mis principales áreas de interés y aprendizaje son:
+
+- Software industrial e Industria 4.0.
+- Automatización y digitalización de procesos productivos.
+- Trazabilidad y gestión de información industrial.
+- Internet de las Cosas (IoT).
+- Machine Learning y Computer Vision.
+- Inteligencia artificial aplicada a la industria.
+- Arquitectura e integración de sistemas.
+
+Busco construir soluciones que conecten el software con los procesos del mundo físico y contribuyan a mejorar la calidad, la eficiencia y la toma de decisiones.
+
+## Fuera del código
+
+- 🎧 Progressive house y música electrónica.
+- 🧠 Psicología, neurociencia y aprendizaje humano.
+- 💬 Conversaciones que conectan experiencias y abren nuevas perspectivas.
+
+Creo en una ingeniería que comprende los procesos, escucha a las personas y transforma necesidades reales en soluciones tecnológicas.
+
+## Conversemos
+
+Estoy interesado en oportunidades y proyectos relacionados con ingeniería de software, software industrial, automatización, transformación digital e inteligencia artificial aplicada.
+
+- 🌐 [Portfolio personal](https://marcio-bagnus.vercel.app/?utm_source=github&utm_medium=referral&utm_campaign=marca_personal&utm_content=readme_contacto)
+- 💼 [LinkedIn](https://www.linkedin.com/in/marciobagnus/)
+- 📫 [marciobagnus@gmail.com](mailto:marciobagnus@gmail.com)
+- 🧵 [LOOMARQ](https://getloomarq.com)
+
+---
+
+*Mente de ingeniero. Curiosidad por las personas. Tecnología con propósito.*
